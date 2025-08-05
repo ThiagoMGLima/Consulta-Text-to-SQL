@@ -1,6 +1,6 @@
 # Projeto Text-to-SQL com LLMs
 
-Este projeto apresenta uma ferramenta que traduz linguagem natural em consultas SQL, permitindo que usuários interajam com bancos de dados MySQL ou PostgreSQL por meio de perguntas em português. A solução utiliza Grandes Modelos de Linguagem (LLMs), através da plataforma Ollama, para realizar a conversão e apresenta uma interface interativa em um notebook Jupyter.
+Este projeto apresenta uma ferramenta que traduz linguagem natural em consultas SQL, permitindo que usuários interajam com bancos de dados MySQL ou PostgreSQL por meio de perguntas em linguagem natural. A solução utiliza Grandes Modelos de Linguagem (LLMs), através da plataforma Ollama, para realizar a conversão e apresenta uma interface interativa em um notebook Jupyter.
 
 ## Visão Geral
 
